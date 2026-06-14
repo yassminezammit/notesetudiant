@@ -1,0 +1,272 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f2f5;
+    font-size: 14px;
+}
+
+
+/* ── NAVBAR ── */
+
+.navbar {
+    background: #1a3c6e;
+    padding: 12px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h1 {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.cote_droite {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.cote_droite a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.cote_droite a:hover {
+    text-decoration: underline;
+}
+
+
+/* ── BOUTONS ONGLETS ── */
+
+.button_etudiants,
+.button_notes,
+.button_classement {
+    padding: 6px 16px;
+    border-radius: 6px;
+    font-size: 13px;
+    cursor: pointer;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    background: transparent;
+    color: white;
+}
+
+.button_etudiants.active,
+.button_notes.active,
+.button_classement.active {
+    background: white;
+    color: #1a3c6e;
+    font-weight: bold;
+    border: none;
+}
+
+.button_etudiants:hover,
+.button_notes:hover,
+.button_classement {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+
+/* ── CONTENU PRINCIPAL ── */
+
+.main {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    padding: 20px;
+}
+
+
+/* ── TABLEAU ── */
+
+.tableau {
+    flex: 1;
+    background-color: white;
+    border-radius: 8px;
+    padding: 20px;
+    border: 1px solid #ddd;
+}
+
+.tableau h2 {
+    font-size: 15px;
+    margin-bottom: 14px;
+    color: #1a3c6e;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: #f0f2f5;
+    padding: 8px 12px;
+    text-align: left;
+    font-size: 12px;
+    color: #666;
+    border-bottom: 2px solid #ddd;
+}
+
+td {
+    padding: 8px 12px;
+    border-bottom: 1px solid #eee;
+    font-size: 13px;
+}
+
+tr:hover {
+    background-color: #f7f9ff;
+}
+
+
+/* ── BOUTONS TABLEAU ── */
+
+.btn_modifier {
+    background: #e8f0fe;
+    color: #1a3c6e;
+    border: none;
+    padding: 4px 8px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+    margin-right: 4px;
+}
+
+.btn_supprimer {
+    background: #fde8e8;
+    color: #c0392b;
+    border: none;
+    padding: 4px 8px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.btn_modifier:hover {
+    background: #d0e8ff;
+}
+
+.btn_supprimer:hover {
+    background: #ffd5d5;
+}
+
+
+/* ── FORMULAIRE ── */
+
+.formulaire {
+    background-color: white;
+    border-radius: 8px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    width: 280px;
+}
+
+.formulaire h2 {
+    font-size: 15px;
+    margin-bottom: 14px;
+    color: #1a3c6e;
+}
+
+.formulaire form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.formulaire label {
+    font-size: 12px;
+    color: #555;
+    font-weight: bold;
+}
+
+.formulaire input,
+.formulaire select {
+    padding: 7px 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 13px;
+    width: 100%;
+}
+
+.formulaire input:focus,
+.formulaire select:focus {
+    border-color: #1a3c6e;
+    outline: none;
+}
+
+
+/* ── BOUTON AJOUTER ── */
+
+#btn_ajoutetudiant,
+#btn_ajoutnote {
+    background: #1a3c6e;
+    color: white;
+    border: none;
+    padding: 9px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+#btn_ajoutetudiant:hover,
+#btn_ajoutnote:hover {
+    background: #142f58;
+}
+
+
+/* ── BOUTON ANNULER ── */
+
+#btn_annuler_joueur,
+#btn_annuler_match {
+    background: #e0e0e0;
+    color: #333;
+    border: none;
+    padding: 9px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+
+/* ── BOUTON EFFACER ── */
+
+button[type="reset"] {
+    background: #f0f2f5;
+    color: #555;
+    border: 1px solid #ddd;
+    padding: 9px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+
+/* ── FOOTER ── */
+
+.footer {
+    background: #1a3c6e;
+    color: rgba(255, 255, 255, 0.6);
+    text-align: center;
+    padding: 12px;
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+
+/* ── RESPONSIVE ── */
+
+@media (max-width: 700px) {
+    .main {
+        flex-direction: column;
+    }
+    .formulaire {
+        width: 100%;
+    }
+}

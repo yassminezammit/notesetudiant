@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>gestion des etudiants </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+        <div class="logo">
+            <h1>Gestion des notes </h1>
+        </div>
+        <div class="cote_droite">
+            <a href="#">Accueil</a>
+            <a href="https://www.polytech-reseau.org/polytech-annecy-chambery/">Polytech</a>
+            <button class="button_etudiants" onclick="switchTab('etudiants')">Etudiants</button>
+            <button class="button_notes" onclick="switchTab('notes')">Notes</button>
+            <button class="button_classement" onclick="switchTab('classement')">classement</button>
+        </div>
+    </div>
+
+    <!-- SECTION etudiants  (visible par défaut) -->
+    <div class="main" id="section_etudiants">
+
+        <div class="tableau">
+            <h2>Liste des etudiants </h2>
+            <table id="tableau_etudiant">
+                <thead>
+                    <tr>
+                        <th>Nom</th>
+                        <th>Email</th>
+                        <th>filiére</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="tbody_etudiants">
+                    <!-- rempli par script.js -->
+                </tbody>
+            </table>
+        </div>
+
+        <div class="formulaire">
+            <h2 id="titre_etudiant">Ajouter un étudiant</h2>
+            <form id="form_etudiant">
+                <label>Nom</label>
+                <input type="text" id="nom" placeholder="Nom complet">
+
+                <label>Email</label>
+                <input type="email" id="email" placeholder="@gmail.com">
+
+                <label>Filiere</label>
+                <select id="filiere">
+                    <option>informatique</option>
+                    <option>Electronique </option>
+                    <option>materiaux </option>
+                </select>
+
+
+                <button type="submit" id="btn_ajoutetudiant">Ajouter</button>
+                <button type="reset" id="btn_effacer" style="display:none;">Annuler</button>
+
+            </form>
+        </div>
+
+    </div>
+
+    <!-- SECTION Notes (cachée par défaut) -->
+    <div class="main" id="section_notes" style="display:none;">
+
+        <div class="tableau">
+            <h2>Liste des notes</h2>
+            <table id="tableau_notes">
+                <thead>
+                    <tr>
+                        <th>Etudiant</th>
+                        <th>Matiére</th>
+                        <th>Note</th>
+                        <th>Actions</th>
+
+                    </tr>
+                </thead>
+                <tbody id="tbody_notes">
+                    <!-- rempli par script.js -->
+                </tbody>
+            </table>
+        </div>
+
+        <div class="formulaire">
+            <h2 id="titre_note">Ajouter une note </h2>
+            <form id="form_note">
+                <label>Etudiant</label>
+                <select id="Etudiant">
+                    <!-- rempli par script.js -->
+                </select>
+
+
+
+                <label>Matiére</label>
+                <input type="text" id="matiere" placeholder="ex:maths">
+
+
+                <label>Note/20</label>
+                <input type="number" id="note">
+
+                <button type="submit" id="btn_ajoutnote">Ajouter</button>
+                <button type="reset">Effacer</button>
+            </form>
+        </div>
+
+    </div>
+    <div class="main" id="classement" style="display:none;">
+
+        <div class="tableau">
+            <h2>classement géneral </h2>
+            <table id="tableau_etudiant">
+                <thead>
+                    <tr>
+                        <th>Rang</th>
+                        <th>Nom</th>
+                        <th>filiere</th>
+                        <th>Moyenne</th>
+                        <th>Mention</th>
+
+                    </tr>
+                </thead>
+                <tbody id="tbody_classement">
+                    <!-- rempli par script.js -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">gestion-notes · Polytech Dijon</div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

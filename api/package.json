@@ -1,0 +1,26 @@
+{
+    "name": "api",
+    "type": "module",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "commonjs",
+    "devDependencies": {
+        "@types/better-sqlite3": "^7.6.13",
+        "@types/node": "^25.9.3",
+        "install": "^0.13.0",
+        "npm": "^11.17.0",
+        "typescript": "^6.0.3"
+    },
+    "dependencies": {
+        "@fastify/cors": "^11.2.0",
+        "better-sqlite3": "^12.10.1",
+        "fastify": "^5.8.5"
+    }
+}
